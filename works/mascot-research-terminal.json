@@ -1,0 +1,14 @@
+{
+  "kind": "mascot",
+  "name": "环星机器人",
+  "author": "WorkSwarm 团队",
+  "about": "身边绕着两颗小卫星。",
+  "tags": [
+    "机器人"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

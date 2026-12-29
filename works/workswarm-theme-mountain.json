@@ -1,0 +1,15 @@
+{
+  "kind": "theme",
+  "name": "山间晨光",
+  "author": "WorkSwarm 团队",
+  "about": "远山一层层退进雾里，太阳刚出来。",
+  "tags": [
+    "自然",
+    "清爽"
+  ],
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true,
+  "pick": true
+}

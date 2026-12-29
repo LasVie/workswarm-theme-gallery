@@ -1,0 +1,14 @@
+{
+  "kind": "mascot",
+  "name": "小狐狸",
+  "author": "WorkSwarm 团队",
+  "about": "尾巴带一点极光色。",
+  "tags": [
+    "动物"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

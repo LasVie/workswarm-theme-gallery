@@ -1,0 +1,15 @@
+{
+  "kind": "bg",
+  "name": "蓝图纸",
+  "author": "WorkSwarm 团队",
+  "about": "工程线稿和网格。",
+  "tags": [
+    "办公",
+    "清爽"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

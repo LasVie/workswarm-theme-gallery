@@ -1,0 +1,14 @@
+{
+  "kind": "mascot",
+  "name": "折纸小鸟",
+  "author": "WorkSwarm 团队",
+  "about": "蓝图纸折成的小鸟。",
+  "tags": [
+    "动物"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

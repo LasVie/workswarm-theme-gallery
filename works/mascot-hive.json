@@ -1,0 +1,14 @@
+{
+  "kind": "mascot",
+  "name": "蜂巢小蜜蜂",
+  "author": "WorkSwarm 团队",
+  "about": "毛茸茸的圆身子。",
+  "tags": [
+    "蜜蜂"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

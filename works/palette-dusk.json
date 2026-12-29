@@ -1,0 +1,17 @@
+{
+  "kind": "palette",
+  "name": "暮紫",
+  "author": "WorkSwarm 团队",
+  "about": "天黑前十分钟的紫。",
+  "tags": [
+    "冷色"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "own",
+  "confirmed": true,
+  "colors": {
+    "accent": "#6b4fa0"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "kind": "palette",
+  "name": "苔绿",
+  "author": "WorkSwarm 团队",
+  "about": "压低了一点的绿。",
+  "tags": [
+    "自然"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "own",
+  "confirmed": true,
+  "colors": {
+    "accent": "#4b7a3a"
+  }
+}

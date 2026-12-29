@@ -1,0 +1,11 @@
+# 原件和要上传的附件放在 Release，不进仓库
+originals/
+release/
+# 只在本机用
+/tools/
+/waiting/
+/维护说明.md
+/创意工坊第一步.png
+.try/
+__pycache__/
+.DS_Store

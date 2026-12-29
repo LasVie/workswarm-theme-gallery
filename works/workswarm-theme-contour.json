@@ -1,0 +1,14 @@
+{
+  "kind": "theme",
+  "name": "等高线",
+  "author": "WorkSwarm 团队",
+  "about": "地形图一样的细线，安静，不抢内容。",
+  "tags": [
+    "图案",
+    "极简"
+  ],
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

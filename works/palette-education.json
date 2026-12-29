@@ -1,0 +1,36 @@
+{
+  "kind": "palette",
+  "name": "晴天",
+  "author": "WorkSwarm 团队",
+  "about": "天蓝色，气泡深一点，压得住蓝天背景。",
+  "tags": [
+    "清爽",
+    "校园"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "own",
+  "confirmed": true,
+  "colors": {
+    "accent": "#2070f3",
+    "tokens": {
+      "--color-sidebar-surface": "#e9f4fe",
+      "--color-sidebar-nav-active": "#cfe7fd",
+      "--color-sidebar-nav-active-hover": "#bdddfb",
+      "--color-sidebar-action-hover": "#dcedfd",
+      "--color-conversation-active-surface": "#cfe7fd",
+      "--color-conversation-active-hover-surface": "#bdddfb",
+      "--color-chat-bubble-user": "rgba(134, 189, 251, 0.92)",
+      "--color-chat-bubble-assistant": "rgba(243, 249, 255, 0.92)",
+      "--color-chat-message-text": "#14283c",
+      "--color-chat-message-meta": "#2a3d52",
+      "--color-settings-nav-surface": "#e9f4fe",
+      "--color-surface-floating": "#e9f4fe",
+      "--color-icon-btn-hover-surface": "rgba(32, 112, 243, 0.09)",
+      "--color-scrollbar-thumb": "rgba(32, 112, 243, 0.3)",
+      "--color-action-primary-subtle": "rgba(32, 112, 243, 0.12)",
+      "--color-border-accent": "rgba(32, 112, 243, 0.5)"
+    }
+  }
+}

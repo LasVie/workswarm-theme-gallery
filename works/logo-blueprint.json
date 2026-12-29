@@ -1,0 +1,14 @@
+{
+  "kind": "logo",
+  "name": "蓝图",
+  "author": "WorkSwarm 团队",
+  "about": "工程图纸的蓝。",
+  "tags": [
+    "办公"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

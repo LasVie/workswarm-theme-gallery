@@ -1,0 +1,922 @@
+{
+ "format": 1,
+ "works": [
+  {
+   "id": "workswarm-theme-mountain",
+   "kind": "theme",
+   "name": "山间晨光",
+   "author": "WorkSwarm 团队",
+   "about": "远山一层层退进雾里，太阳刚出来。",
+   "tags": [
+    "自然",
+    "清爽"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "pick": true,
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-mountain.zip",
+    "size": 20879,
+    "sha256": "23f571b0d988062b19abe53d8614fd7194b2889dce5819cc2060cfc811772e82"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-mountain.webp",
+    "size": 28898,
+    "sha256": "b3fe4fb96be1f60922aa233cba92b7e409bd1be2f52af1c51820730385a9eb9a"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-mountain-1.0.0.zip",
+     "size": 709799,
+     "sha256": "569722f4425aa4ad99df4b81a91db6fd7cb2906a243c2d1c51c9a7ad195ab6a4"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-blueprint",
+   "kind": "theme",
+   "name": "晨雾蓝图",
+   "author": "WorkSwarm 团队",
+   "about": "淡蓝灰底上的工程线稿，适合长时间工作。",
+   "tags": [
+    "办公",
+    "清爽"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-blueprint.zip",
+    "size": 23909,
+    "sha256": "449b9326cd0b67105f55dc42fb3d659a488d8d8910d95641d2216e7b6b35b8b3"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-blueprint.webp",
+    "size": 31208,
+    "sha256": "8bbba5033f8f1e25ba6444f59eb0c38ef2db0189be0cbd407f1cb0702238c48b"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-blueprint-1.0.0.zip",
+     "size": 805283,
+     "sha256": "917a9b656fefb5445e2480e68a2ad2db145dfb48beba762d7459708718287c3e"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-contour",
+   "kind": "theme",
+   "name": "等高线",
+   "author": "WorkSwarm 团队",
+   "about": "地形图一样的细线，安静，不抢内容。",
+   "tags": [
+    "图案",
+    "极简"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-contour.zip",
+    "size": 33026,
+    "sha256": "f29a1064cf6c1ef080748b7d563f8d1a66cf59a6a209893fe7f4b42dd6ef43e9"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-contour.webp",
+    "size": 47734,
+    "sha256": "c7e144631ba69c6d179e66648886203aea2b5341d8b1046ad8a84b6fc036d83e"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-contour-1.0.0.zip",
+     "size": 753613,
+     "sha256": "cc1f96a5350e256748b9b3e5fc024280b4ef3766cb22c44c68c0e07dd0c326b0"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-dune",
+   "kind": "theme",
+   "name": "沙丘来信",
+   "author": "WorkSwarm 团队",
+   "about": "暖沙色的长坡，傍晚的光。",
+   "tags": [
+    "自然",
+    "暖色"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-dune.zip",
+    "size": 38912,
+    "sha256": "bdc62477b4774b5bc46de7c83df8cdd2a59726962b7cf7b184257793398cfa08"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-dune.webp",
+    "size": 32396,
+    "sha256": "a32e110d8afdc3adac2088f29c18813d5e6dc67ca13c90c93093adc1a3b30e00"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-dune-1.0.0.zip",
+     "size": 3994418,
+     "sha256": "3fbdff14e2ab9b49b28894c6f8651ccaf25d03279f8d55769bc87c9118985ebf"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-finance",
+   "kind": "theme",
+   "name": "金海领航",
+   "author": "WorkSwarm 团队",
+   "about": "米金底上的金条和金币，侧边栏和气泡都是配套的暖色。",
+   "tags": [
+    "办公",
+    "暖色"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-finance.zip",
+    "size": 50919,
+    "sha256": "197757a6bc74416a3b7b6b2fff73dcc4f4a5ccb89ffb8508628c68c75d9e6721"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-finance.webp",
+    "size": 35102,
+    "sha256": "63305c50be3b4c57c9d46d42a829b025213d0988f957fa8022ba95ebc3f35d37"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-finance-1.0.0.zip",
+     "size": 5431409,
+     "sha256": "f375d65293c62f2af8480ccfb459003ce0e01855a3ca49e5dda6a025839f3834"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-gradient",
+   "kind": "theme",
+   "name": "活力焕采",
+   "author": "WorkSwarm 团队",
+   "about": "白底上的橙、紫、蓝柔光，很轻。",
+   "tags": [
+    "极简",
+    "清爽"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-gradient.zip",
+    "size": 6799,
+    "sha256": "6331b8c6ea02e91d00d6df96866d4d1b45dd833138317acd62d36e233080acdc"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-gradient.webp",
+    "size": 29376,
+    "sha256": "aff028fed7c5af407351979c2dec0853f1276e14728ac2cbf4cd6bd6c0f73efb"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-gradient-1.0.0.zip",
+     "size": 537984,
+     "sha256": "69cc62ef8fc1b002ffba00a9d9bbb41eb390773d6e02e773469c96518847d99e"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-leaf",
+   "kind": "theme",
+   "name": "窗边绿植",
+   "author": "WorkSwarm 团队",
+   "about": "大片留白，只有两角的叶子。",
+   "tags": [
+    "自然",
+    "极简"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-leaf.zip",
+    "size": 24701,
+    "sha256": "d78fa4bc4d42e3dc2b08ab33d669042e3811a041fef5f4f854fa17550a6fbd8b"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-leaf.webp",
+    "size": 34378,
+    "sha256": "1be1471ddfc7b55115d675ccf124081fbcb0a853d974c620ce755d6034107c8c"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-leaf-1.0.0.zip",
+     "size": 775232,
+     "sha256": "4ec8c63c51a551906dcd8d85065ee89f2e49417332fc5f6bae71c7ee846ad63e"
+    }
+   }
+  },
+  {
+   "id": "workswarm-theme-wave",
+   "kind": "theme",
+   "name": "青海波",
+   "author": "WorkSwarm 团队",
+   "about": "一片片叠起来的水纹，从浅到深。",
+   "tags": [
+    "图案",
+    "清爽"
+   ],
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "version": "1.0.0",
+   "look": {
+    "url": "looks/workswarm-theme-wave.zip",
+    "size": 20571,
+    "sha256": "f654c785e2ca67048655f477e877fd78ef1b7681b2a0f2c0166e87dfbf0eb32d"
+   },
+   "cover": {
+    "url": "covers/workswarm-theme-wave.webp",
+    "size": 58744,
+    "sha256": "b2758d8be773ecc63482a635a9c186713efe3a19c47a70fd63307c68ef01e04a"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/workswarm-theme-wave-1.0.0.zip",
+     "size": 712716,
+     "sha256": "4d248f3a6b3dc207af870a8fa8c77210ad9137796fb392068ebb41dbb4996e83"
+    }
+   }
+  },
+  {
+   "id": "bg-blueprint",
+   "kind": "bg",
+   "name": "蓝图纸",
+   "author": "WorkSwarm 团队",
+   "about": "工程线稿和网格。",
+   "tags": [
+    "办公",
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-blueprint.webp",
+    "size": 13374,
+    "sha256": "34f03d0571b129f0d13b791a38d4f57fe82e709c1a53a83e7f67280f4297da1d"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-blueprint-1.0.0.svg",
+     "size": 2298,
+     "sha256": "136ac39619d7fb0b12e46cb96f1ca0bdc6044e60ef4b1f7f479e21d5151f5b05"
+    }
+   }
+  },
+  {
+   "id": "bg-contour",
+   "kind": "bg",
+   "name": "等高线",
+   "author": "WorkSwarm 团队",
+   "about": "浅底细线。",
+   "tags": [
+    "图案",
+    "极简"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-contour.webp",
+    "size": 49410,
+    "sha256": "e01176b21c18c72bc2c09ed4706370a934e0a2382db12793346a7c5d0b34bea5"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-contour-1.0.0.svg",
+     "size": 33379,
+     "sha256": "8f11f2110bb06154188829978bd36d860c68728f55c0170995972fbcfdda1487"
+    }
+   }
+  },
+  {
+   "id": "bg-dune",
+   "kind": "bg",
+   "name": "沙丘",
+   "author": "WorkSwarm 团队",
+   "about": "暖沙色，下半部分较深。",
+   "tags": [
+    "自然",
+    "暖色"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-dune.webp",
+    "size": 15138,
+    "sha256": "416bb6762b6e3ff806fbace50a899d3cb0af0c08dfab69e0f5e047e25a12e1c2"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-dune-1.0.0.svg",
+     "size": 14166,
+     "sha256": "c49a1a072af8faf9db91c415a22b110d6491a98ed5e0e9c54cfcf27bdcd775c0"
+    }
+   }
+  },
+  {
+   "id": "bg-finance",
+   "kind": "bg",
+   "name": "金色光影",
+   "author": "WorkSwarm 团队",
+   "about": "浅金色，四角有金条和金币。",
+   "tags": [
+    "办公",
+    "暖色"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "spec": "3840 × 2080",
+   "cover": {
+    "url": "covers/bg-finance.webp",
+    "size": 23170,
+    "sha256": "5e6547c3d47b884862307d7448d6b49905ab55a3463ab4b6924966885464c8f2"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-finance-1.0.0.webp",
+     "size": 3634120,
+     "sha256": "63d9133f48a732622549e959234fb8a7247e7e2c96a2cde1d3c58b4ee0e5deef"
+    }
+   }
+  },
+  {
+   "id": "bg-gradient",
+   "kind": "bg",
+   "name": "柔光",
+   "author": "WorkSwarm 团队",
+   "about": "接近白色的橙紫蓝渐变。",
+   "tags": [
+    "极简",
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "spec": "3840 × 2080",
+   "cover": {
+    "url": "covers/bg-gradient.webp",
+    "size": 4190,
+    "sha256": "b1ac1cc8a23ec88ae86109605ffc4e656d97d054b2453a2b85b4257850d57704"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-gradient-1.0.0.webp",
+     "size": 529400,
+     "sha256": "b8618bfb693707121e7e073c14b13cd8daf56001b83c10bd546b555769f76883"
+    }
+   }
+  },
+  {
+   "id": "bg-leaf",
+   "kind": "bg",
+   "name": "剪纸叶影",
+   "author": "WorkSwarm 团队",
+   "about": "中间留白，字压在上面看得清。",
+   "tags": [
+    "自然",
+    "极简"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-leaf.webp",
+    "size": 15910,
+    "sha256": "8f491664e7ea193375edc3fe27fd11057258673458c458c4df14dbd98e5b2592"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-leaf-1.0.0.svg",
+     "size": 30461,
+     "sha256": "d197f2ef21b6b7c0b2a03fd3827ef2cb0e714a6689e0a6c7a19ccde0e0cf4fd6"
+    }
+   }
+  },
+  {
+   "id": "bg-mountain",
+   "kind": "bg",
+   "name": "远山",
+   "author": "WorkSwarm 团队",
+   "about": "雾里的山，中间偏亮。",
+   "tags": [
+    "自然",
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-mountain.webp",
+    "size": 12506,
+    "sha256": "89f742a5fcece2f21a361db60633b8f0e5699fb335b941c67b8df18fbd00cf5a"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-mountain-1.0.0.svg",
+     "size": 6051,
+     "sha256": "cb9489eef9e48cfe5052776fbc4c57289ce8a610f8b0bdfd5672d91817992b99"
+    }
+   }
+  },
+  {
+   "id": "bg-wave",
+   "kind": "bg",
+   "name": "青海波",
+   "author": "WorkSwarm 团队",
+   "about": "连续图案，窗口多宽都能铺满。",
+   "tags": [
+    "图案",
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/bg-wave.webp",
+    "size": 80868,
+    "sha256": "634a02e9ca784354b27de8d774c400f3b26fe999872775ab32c9b658465e28d3"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/bg-wave-1.0.0.svg",
+     "size": 52860,
+     "sha256": "c7197bbdc7962c99ca1633da0269080fed6a0b698688dc00c552ac509d40d322"
+    }
+   }
+  },
+  {
+   "id": "mascot-aurora",
+   "kind": "mascot",
+   "name": "小狐狸",
+   "author": "WorkSwarm 团队",
+   "about": "尾巴带一点极光色。",
+   "tags": [
+    "动物"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "400 × 400，有悬停动画",
+   "cover": {
+    "url": "covers/mascot-aurora.webp",
+    "size": 15454,
+    "sha256": "696b15a409c8bdd4764ccb40538a84905bf052a072bea3007d044f5e05cbbe27"
+   },
+   "files": {
+    "hover": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-aurora-1.0.0-hover.webp",
+     "size": 636396,
+     "sha256": "28577ca3c1b6e80e33ea1d3fc4b62566c356004192bb22c1c8541bccaabe06de"
+    },
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-aurora-1.0.0.png",
+     "size": 92988,
+     "sha256": "8e64f52ae56330bb4d6a3a44e562cdb6b3beaffb377e3a3816203e245701a5e7"
+    }
+   }
+  },
+  {
+   "id": "mascot-blueprint",
+   "kind": "mascot",
+   "name": "折纸小鸟",
+   "author": "WorkSwarm 团队",
+   "about": "蓝图纸折成的小鸟。",
+   "tags": [
+    "动物"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "400 × 400，有悬停动画",
+   "cover": {
+    "url": "covers/mascot-blueprint.webp",
+    "size": 18496,
+    "sha256": "1dc6a78bf705be489a6be9787ba8a5156c7d19554c43254d7e4091f2901e384d"
+   },
+   "files": {
+    "hover": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-blueprint-1.0.0-hover.webp",
+     "size": 683004,
+     "sha256": "7ed51a813ea7feb2a5c888a65456c28c88329c452618ef18f9e8656b40e30d0d"
+    },
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-blueprint-1.0.0.png",
+     "size": 114338,
+     "sha256": "98808da0ff44b7dea5b20d0e98d573cb2aed721f0bf7b9d19860c11a4b37f79c"
+    }
+   }
+  },
+  {
+   "id": "mascot-finance",
+   "kind": "mascot",
+   "name": "船长小蜜蜂",
+   "author": "WorkSwarm 团队",
+   "about": "打着领结，握着舵盘。",
+   "tags": [
+    "蜜蜂",
+    "办公"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "spec": "400 × 400，有悬停动画",
+   "cover": {
+    "url": "covers/mascot-finance.webp",
+    "size": 15130,
+    "sha256": "8afba0c336d5c14c5c1f8d6811e8a85472d0dbeb126cf92222f01092c743331c"
+   },
+   "files": {
+    "hover": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-finance-1.0.0-hover.webp",
+     "size": 1652172,
+     "sha256": "e9e893ad8b2a3677dc9a4628eb4a52e233e3c187cf45bced260a1d382b3ce1d9"
+    },
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-finance-1.0.0.png",
+     "size": 101455,
+     "sha256": "afe6ef3afb7903c06ecd3685aa4ff57751a6e8d85ed8c5dce0e4eb49b2542b56"
+    }
+   }
+  },
+  {
+   "id": "mascot-hive",
+   "kind": "mascot",
+   "name": "蜂巢小蜜蜂",
+   "author": "WorkSwarm 团队",
+   "about": "毛茸茸的圆身子。",
+   "tags": [
+    "蜜蜂"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "1254 × 1254，有悬停动画",
+   "cover": {
+    "url": "covers/mascot-hive.webp",
+    "size": 31920,
+    "sha256": "e79e7a8c14779f1ba718786df7b7824c157154fbe1193e5204747aae25e7feb6"
+   },
+   "files": {
+    "hover": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-hive-1.0.0-hover.webp",
+     "size": 3805640,
+     "sha256": "da786734a6d3be899af42c5d9eeabd670ef9058992d8c7222c5d38e3cd3e6499"
+    },
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-hive-1.0.0.png",
+     "size": 1406481,
+     "sha256": "5b72230e2b47f74e61c5c47f793906daa4057337c3757c5cde954d383c681b71"
+    }
+   }
+  },
+  {
+   "id": "mascot-research-terminal",
+   "kind": "mascot",
+   "name": "环星机器人",
+   "author": "WorkSwarm 团队",
+   "about": "身边绕着两颗小卫星。",
+   "tags": [
+    "机器人"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "400 × 400，有悬停动画",
+   "cover": {
+    "url": "covers/mascot-research-terminal.webp",
+    "size": 13962,
+    "sha256": "b23eb508aa8ddeb686a167663003d8d7c04beb749748430d581a46f246b373b9"
+   },
+   "files": {
+    "hover": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-research-terminal-1.0.0-hover.webp",
+     "size": 584554,
+     "sha256": "3cb9e9b89f83d64f4496213866ed9db71899ceb3075e0273acabd4b4affc8aa6"
+    },
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/mascot-research-terminal-1.0.0.png",
+     "size": 60622,
+     "sha256": "1c1ccfe7aadbd8ce1b339c6b25c4d07a032595fc4f8dc2896d577ef16a56a328"
+    }
+   }
+  },
+  {
+   "id": "logo-blueprint",
+   "kind": "logo",
+   "name": "蓝图",
+   "author": "WorkSwarm 团队",
+   "about": "工程图纸的蓝。",
+   "tags": [
+    "办公"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/logo-blueprint.webp",
+    "size": 7480,
+    "sha256": "c34e2ddfe1a87b2cb76d07369021da02995d9fd27360f5788dd1f194f828e7d8"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/logo-blueprint-1.0.0.svg",
+     "size": 7065,
+     "sha256": "134ef6b6b1c798fd9e5a02ffb8b14c6103120f7e9cc29368806780faf162d7f0"
+    }
+   }
+  },
+  {
+   "id": "logo-hive",
+   "kind": "logo",
+   "name": "蜂巢",
+   "author": "WorkSwarm 团队",
+   "about": "琥珀色的蜂巢。",
+   "tags": [
+    "蜜蜂"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/logo-hive.webp",
+    "size": 8410,
+    "sha256": "6e00af734c6ffcc74b73ed7e9e495568981e592e73eebcc2078421b09e19f953"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/logo-hive-1.0.0.svg",
+     "size": 7119,
+     "sha256": "5edd130d50d6b320014bd844574d32bb4fa490959b3b3a37d5a8d015fde4ab1e"
+    }
+   }
+  },
+  {
+   "id": "logo-leaf",
+   "kind": "logo",
+   "name": "叶子",
+   "author": "WorkSwarm 团队",
+   "about": "一片叶子。",
+   "tags": [
+    "自然"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/logo-leaf.webp",
+    "size": 3894,
+    "sha256": "289f3cdd6bbec2d6a003a4d3c14feb39bbaaa1b1fde1460a3ea13936fce51ac1"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/logo-leaf-1.0.0.svg",
+     "size": 294,
+     "sha256": "719871ee8db6db25fe4f4f89b8a0f2fdc756882009d0ba06a56dbf77e84fe637"
+    }
+   }
+  },
+  {
+   "id": "logo-wave",
+   "kind": "logo",
+   "name": "水纹",
+   "author": "WorkSwarm 团队",
+   "about": "两道水纹，小尺寸也认得出。",
+   "tags": [
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/logo-wave.webp",
+    "size": 4924,
+    "sha256": "7e41956eafb3768fca84940591013c30a538d2f2cf9e366ea3bfb279e588f8b9"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/logo-wave-1.0.0.svg",
+     "size": 312,
+     "sha256": "b1de3708be741fd5193d4f88d553e05cee507e8deac7c2ce587bf357a0700c97"
+    }
+   }
+  },
+  {
+   "id": "boot-dawn",
+   "kind": "boot",
+   "name": "日出",
+   "author": "WorkSwarm 团队",
+   "about": "太阳从山后升起来，淡入再淡出。",
+   "tags": [
+    "自然"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "ai",
+   "spec": "矢量图",
+   "cover": {
+    "url": "covers/boot-dawn.webp",
+    "size": 12506,
+    "sha256": "89f742a5fcece2f21a361db60633b8f0e5699fb335b941c67b8df18fbd00cf5a"
+   },
+   "files": {
+    "main": {
+     "url": "https://github.com/LasVie/workswarm-theme-gallery/releases/download/2026-12-29/boot-dawn-1.0.0.svg",
+     "size": 6051,
+     "sha256": "cb9489eef9e48cfe5052776fbc4c57289ce8a610f8b0bdfd5672d91817992b99"
+    }
+   }
+  },
+  {
+   "id": "palette-dusk",
+   "kind": "palette",
+   "name": "暮紫",
+   "author": "WorkSwarm 团队",
+   "about": "天黑前十分钟的紫。",
+   "tags": [
+    "冷色"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#6b4fa0"
+   }
+  },
+  {
+   "id": "palette-education",
+   "kind": "palette",
+   "name": "晴天",
+   "author": "WorkSwarm 团队",
+   "about": "天蓝色，气泡深一点，压得住蓝天背景。",
+   "tags": [
+    "清爽",
+    "校园"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#2070f3",
+    "tokens": {
+     "--color-sidebar-surface": "#e9f4fe",
+     "--color-sidebar-nav-active": "#cfe7fd",
+     "--color-sidebar-nav-active-hover": "#bdddfb",
+     "--color-sidebar-action-hover": "#dcedfd",
+     "--color-conversation-active-surface": "#cfe7fd",
+     "--color-conversation-active-hover-surface": "#bdddfb",
+     "--color-chat-bubble-user": "rgba(134, 189, 251, 0.92)",
+     "--color-chat-bubble-assistant": "rgba(243, 249, 255, 0.92)",
+     "--color-chat-message-text": "#14283c",
+     "--color-chat-message-meta": "#2a3d52",
+     "--color-settings-nav-surface": "#e9f4fe",
+     "--color-surface-floating": "#e9f4fe",
+     "--color-icon-btn-hover-surface": "rgba(32, 112, 243, 0.09)",
+     "--color-scrollbar-thumb": "rgba(32, 112, 243, 0.3)",
+     "--color-action-primary-subtle": "rgba(32, 112, 243, 0.12)",
+     "--color-border-accent": "rgba(32, 112, 243, 0.5)"
+    }
+   }
+  },
+  {
+   "id": "palette-maple",
+   "kind": "palette",
+   "name": "枫糖",
+   "author": "WorkSwarm 团队",
+   "about": "烤过的橙棕色。",
+   "tags": [
+    "暖色"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#a4552f"
+   }
+  },
+  {
+   "id": "palette-moss",
+   "kind": "palette",
+   "name": "苔绿",
+   "author": "WorkSwarm 团队",
+   "about": "压低了一点的绿。",
+   "tags": [
+    "自然"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#4b7a3a"
+   }
+  },
+  {
+   "id": "palette-science",
+   "kind": "palette",
+   "name": "实验室",
+   "author": "WorkSwarm 团队",
+   "about": "很淡的蓝，文字偏深。",
+   "tags": [
+    "清爽",
+    "极简"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#2070f3",
+    "tokens": {
+     "--color-sidebar-surface": "#eaf2fe",
+     "--color-sidebar-nav-active": "#d7e8fe",
+     "--color-sidebar-nav-active-hover": "#c6dcfc",
+     "--color-sidebar-action-hover": "#e1edfe",
+     "--color-conversation-active-surface": "#d7e8fe",
+     "--color-conversation-active-hover-surface": "#c6dcfc",
+     "--color-chat-bubble-user": "rgba(215, 232, 254, 0.85)",
+     "--color-chat-bubble-assistant": "rgba(241, 246, 254, 0.9)",
+     "--color-chat-message-text": "#16253a",
+     "--color-chat-message-meta": "#47596f",
+     "--color-settings-nav-surface": "#eaf2fe",
+     "--color-surface-floating": "#eaf2fe",
+     "--color-icon-btn-hover-surface": "rgba(32, 112, 243, 0.09)",
+     "--color-scrollbar-thumb": "rgba(32, 112, 243, 0.3)",
+     "--color-action-primary-subtle": "rgba(32, 112, 243, 0.12)",
+     "--color-border-accent": "rgba(32, 112, 243, 0.5)"
+    }
+   }
+  },
+  {
+   "id": "palette-sea",
+   "kind": "palette",
+   "name": "海盐",
+   "author": "WorkSwarm 团队",
+   "about": "青绿色，冷静但不冷。",
+   "tags": [
+    "清爽"
+   ],
+   "version": "1.0.0",
+   "date": "2026-12-29",
+   "license": "by",
+   "source": "own",
+   "colors": {
+    "accent": "#2f7f86"
+   }
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "logo",
+  "name": "蜂巢",
+  "author": "WorkSwarm 团队",
+  "about": "琥珀色的蜂巢。",
+  "tags": [
+    "蜜蜂"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "ai",
+  "confirmed": true
+}

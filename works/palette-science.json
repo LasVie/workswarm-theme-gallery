@@ -1,0 +1,36 @@
+{
+  "kind": "palette",
+  "name": "实验室",
+  "author": "WorkSwarm 团队",
+  "about": "很淡的蓝，文字偏深。",
+  "tags": [
+    "清爽",
+    "极简"
+  ],
+  "version": "1.0.0",
+  "date": "2026-12-29",
+  "license": "by",
+  "source": "own",
+  "confirmed": true,
+  "colors": {
+    "accent": "#2070f3",
+    "tokens": {
+      "--color-sidebar-surface": "#eaf2fe",
+      "--color-sidebar-nav-active": "#d7e8fe",
+      "--color-sidebar-nav-active-hover": "#c6dcfc",
+      "--color-sidebar-action-hover": "#e1edfe",
+      "--color-conversation-active-surface": "#d7e8fe",
+      "--color-conversation-active-hover-surface": "#c6dcfc",
+      "--color-chat-bubble-user": "rgba(215, 232, 254, 0.85)",
+      "--color-chat-bubble-assistant": "rgba(241, 246, 254, 0.9)",
+      "--color-chat-message-text": "#16253a",
+      "--color-chat-message-meta": "#47596f",
+      "--color-settings-nav-surface": "#eaf2fe",
+      "--color-surface-floating": "#eaf2fe",
+      "--color-icon-btn-hover-surface": "rgba(32, 112, 243, 0.09)",
+      "--color-scrollbar-thumb": "rgba(32, 112, 243, 0.3)",
+      "--color-action-primary-subtle": "rgba(32, 112, 243, 0.12)",
+      "--color-border-accent": "rgba(32, 112, 243, 0.5)"
+    }
+  }
+}
